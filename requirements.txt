@@ -1,0 +1,5 @@
+langchain_core==1.9.2
+langchain_openai==1.8.8
+langchain_pinecone==0.0.1
+pinecone==10.3.0
+python-dotenv==1.2.4

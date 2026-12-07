@@ -1,0 +1,15 @@
+[project]
+name = "localvectorstore"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "langchain-core>=1.9.2",
+    "langchain-openai>=1.8.8",
+    "langchain-pinecone>=0.2.13",
+    "langchain-text-splitters>=1.2.0",
+    "langchain-unstructured>=1.0.1",
+    "python-dotenv>=1.2.4",
+    "unstructured>=0.27.39",
+]
